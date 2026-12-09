@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Hi 👋, I'm Muhammad Shahbaz</h1>
-<h3>IT Systems & Network Associate &nbsp;·&nbsp; Enterprise Infrastructure & Endpoint Operations &nbsp;·&nbsp; BSIT @ PUCIT</h3>
+<h3>System and Network Support Engineer &nbsp;|&nbsp; IT Support Engineer &nbsp;|&nbsp; Active Directory &nbsp;|&nbsp; Cisco Networking &nbsp;|&nbsp; Windows Server</h3>
 
 <br/>
 
@@ -23,12 +23,31 @@
 
 ### 🚀 About Me
 
-An **IT Systems & Network Associate** dedicated to maintaining reliable IT operations, managing endpoint infrastructure, and supporting core network setup. Experienced in combining automated systems deployment with hands-on hardware and network administration.
+I work in **System and Network Support** at Akhuwat Institute in Kasur, where I keep a campus network and its users running day to day. My work covers Active Directory accounts, ManageEngine Endpoint Central deployments, Cisco VLANs and wireless, PoE cameras, structured cabling, and hardware troubleshooting, with IT assets documented along the way.
+
+Before this I completed a System Support internship at Sybrid Pvt Ltd in Lahore, and I graduated with a **BS in Information Technology from the University of the Punjab (2026)**.
+
+Outside work I build labs to practise properly, an Active Directory lab on Windows Server and a set of Cisco Packet Tracer network designs, both linked below.
+
+I am open to IT Support and System and Network Support roles in **Lahore**, and I am working toward System and Network Administration, then Cloud and DevOps.
 
 - 🖥️ Managing enterprise endpoint deployments, OS imaging, and patch policies using **ManageEngine Endpoint Central**
-- 🌐 Configuring and monitoring network infrastructure including **Switches, Access Points, WLCs, and VLANs**
+- 🌐 Configuring and supporting network infrastructure including **Switches, Access Points, WLCs, and VLANs**
 - 📐 Modeling and mapping multi-building campus network topologies in **Cisco Packet Tracer**
-- 🛠️ Resolving daily hardware/software incidents, managing Active Directory assets, and maintaining clear IT documentation
+- 🛠️ Resolving daily hardware and software incidents, supporting **Active Directory**, and maintaining clear IT documentation
+
+---
+
+### 📌 Featured Projects
+
+**[Enterprise Active Directory Lab](https://github.com/shahbazzubair/Active-Directory-Lab)**
+A hands-on Active Directory lab I built in a virtual environment: Windows Server domain controller setup, user and group management, Group Policy, DNS and DHCP, and joining client machines to the domain.
+
+**[Cisco Packet Tracer Labs](https://github.com/shahbazzubair/cisco-packet-tracer-labs)**
+My Cisco Packet Tracer networking labs: a campus network with core and access switches, VLANs, fibre uplinks and a Wireless LAN Controller, plus a multi-site network joining two LANs with routers, with full connectivity testing.
+
+**[Portfolio Website](https://shahbazzubair.github.io)**
+My personal portfolio website with my IT support and system and network administration work, projects and experience.
 
 ---
 
