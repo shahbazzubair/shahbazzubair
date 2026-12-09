@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>Hi 👋, I'm Muhammad Shahbaz</h1>
-<h3>System and Network Support Engineer &nbsp;|&nbsp; IT Support Engineer &nbsp;|&nbsp; Active Directory &nbsp;|&nbsp; Cisco Networking &nbsp;|&nbsp; Windows Server</h3>
+<h3>System and Network Support Engineer &nbsp;|&nbsp; Active Directory &nbsp;|&nbsp; Cisco Networking &nbsp;|&nbsp; Windows Server</h3>
 
 <br/>
 
@@ -23,31 +23,9 @@
 
 ### 🚀 About Me
 
-I work in **System and Network Support** at Akhuwat Institute in Kasur, where I keep a campus network and its users running day to day. My work covers Active Directory accounts, ManageEngine Endpoint Central deployments, Cisco VLANs and wireless, PoE cameras, structured cabling, and hardware troubleshooting, with IT assets documented along the way.
+I work in System and Network Support at Akhuwat Institute in Kasur, looking after a campus network: Active Directory, Endpoint Central, Cisco VLANs and wireless, PoE cameras, cabling, and day to day troubleshooting. BS IT, University of the Punjab (2026). I am open to roles in Lahore and working toward System and Network Administration, then Cloud and DevOps.
 
-Before this I completed a System Support internship at Sybrid Pvt Ltd in Lahore, and I graduated with a **BS in Information Technology from the University of the Punjab (2026)**.
-
-Outside work I build labs to practise properly, an Active Directory lab on Windows Server and a set of Cisco Packet Tracer network designs, both linked below.
-
-I am open to IT Support and System and Network Support roles in **Lahore**, and I am working toward System and Network Administration, then Cloud and DevOps.
-
-- 🖥️ Managing enterprise endpoint deployments, OS imaging, and patch policies using **ManageEngine Endpoint Central**
-- 🌐 Configuring and supporting network infrastructure including **Switches, Access Points, WLCs, and VLANs**
-- 📐 Modeling and mapping multi-building campus network topologies in **Cisco Packet Tracer**
-- 🛠️ Resolving daily hardware and software incidents, supporting **Active Directory**, and maintaining clear IT documentation
-
----
-
-### 📌 Featured Projects
-
-**[Enterprise Active Directory Lab](https://github.com/shahbazzubair/Active-Directory-Lab)**
-A hands-on Active Directory lab I built in a virtual environment: Windows Server domain controller setup, user and group management, Group Policy, DNS and DHCP, and joining client machines to the domain.
-
-**[Cisco Packet Tracer Labs](https://github.com/shahbazzubair/cisco-packet-tracer-labs)**
-My Cisco Packet Tracer networking labs: a campus network with core and access switches, VLANs, fibre uplinks and a Wireless LAN Controller, plus a multi-site network joining two LANs with routers, with full connectivity testing.
-
-**[Portfolio Website](https://shahbazzubair.github.io)**
-My personal portfolio website with my IT support and system and network administration work, projects and experience.
+Full details are on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) and my [Portfolio](https://shahbazzubair.github.io). My lab projects are pinned below.
 
 ---
 
@@ -56,10 +34,7 @@ My personal portfolio website with my IT support and system and network administ
 **🖥️ Systems, OS & Endpoint Management**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=windows" height="40" title="Windows Server & OS" />
-  <img src="https://skillicons.dev/icons?i=ubuntu" height="40" title="Ubuntu / Linux" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="40" title="PowerShell" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" title="Command Line / Bash / WSL" />
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,bash" height="48" title="Windows Server & OS, Ubuntu / Linux, PowerShell, Bash / WSL" />
 </p>
 
 **💻 Virtualization & Homelab**
@@ -72,18 +47,17 @@ My personal portfolio website with my IT support and system and network administ
 **🌐 Networking & Security**
 
 <p>
-  <img src="https://cdn.simpleicons.org/cisco/049FD9" height="40" title="Cisco Switches & Networking" />
-  <img src="https://cdn.simpleicons.org/wireshark/167EC6" height="40" title="Wireshark" />
-  <img src="https://skillicons.dev/icons?i=linux" height="40" title="PuTTY / SSH / Terminal" />
+  <img src="https://cdn.simpleicons.org/cisco/049FD9" height="48" title="Cisco Switches & Networking" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/wireshark/167EC6" height="48" title="Wireshark" />
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=linux" height="48" title="PuTTY / SSH / Terminal" />
 </p>
 
 **⚙️ Developer Tools & Scripting**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" height="40" title="Python" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" title="GitHub" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" height="48" title="Python, Git, GitHub, VS Code" />
 </p>
 
 ---
