@@ -12,7 +12,7 @@
 </a>
 &nbsp;
 <a href="https://shahbazzubair.github.io" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" height="40" title="Portfolio" />
+  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF" height="40" title="Portfolio Website" />
 </a>
 
 </div>
@@ -36,24 +36,21 @@ Full details on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) and [P
 
 ### 🛠️ Tech Stack & Systems
 
-**Systems, OS & Endpoint Management**
+**Systems & OS**
 
 <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,bash" height="48" title="Windows Server & OS, Ubuntu / Linux, PowerShell, Bash / WSL" />
 
-<img src="https://img.shields.io/badge/Active_Directory-0D1117?style=for-the-badge" height="28" title="Active Directory" />
-<img src="https://img.shields.io/badge/Endpoint_Central-0D1117?style=for-the-badge" height="28" title="ManageEngine Endpoint Central" />
-
 **Virtualization & Homelab**
 
-<img src="https://img.shields.io/badge/VMware-0D1117?style=for-the-badge&logo=vmware&logoColor=white" height="28" title="VMware Workstation" />
-<img src="https://img.shields.io/badge/VirtualBox-0D1117?style=for-the-badge&logo=virtualbox&logoColor=white" height="28" title="Oracle VirtualBox" />
+<img src="https://cdn.simpleicons.org/vmware" height="48" title="VMware Workstation" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/virtualbox" height="48" title="Oracle VirtualBox" />
 
 **Networking & Security**
 
-<img src="https://img.shields.io/badge/Cisco-0D1117?style=for-the-badge&logo=cisco&logoColor=white" height="28" title="Cisco Switches & Networking" />
-<img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=white" height="28" title="Wireshark" />
-<img src="https://img.shields.io/badge/Packet_Tracer-0D1117?style=for-the-badge" height="28" title="Cisco Packet Tracer" />
-<img src="https://img.shields.io/badge/PuTTY-0D1117?style=for-the-badge" height="28" title="PuTTY / SSH" />
+<img src="https://cdn.simpleicons.org/cisco/049FD9" height="48" title="Cisco Switches & Networking" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/wireshark/167EC6" height="48" title="Wireshark" />
 
 **Developer Tools & Scripting**
 
@@ -92,7 +89,7 @@ Full details on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) and [P
 </a>
 &nbsp;
 <a href="https://shahbazzubair.github.io" target="_blank">
-  <img src="https://skillicons.dev/icons?i=github" height="40" title="Portfolio" />
+  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF" height="40" title="Portfolio Website" />
 </a>
 
 <br/>
