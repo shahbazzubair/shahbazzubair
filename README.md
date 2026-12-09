@@ -12,7 +12,7 @@
 </a>
 &nbsp;
 <a href="https://shahbazzubair.github.io" target="_blank">
-  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF" height="54" title="Portfolio Website" />
+  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF&height=40" height="40" title="Portfolio Website" />
 </a>
 
 </div>
@@ -89,7 +89,7 @@ Full details on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) and [P
 </a>
 &nbsp;
 <a href="https://shahbazzubair.github.io" target="_blank">
-  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF" height="54" title="Portfolio Website" />
+  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF&height=40" height="40" title="Portfolio Website" />
 </a>
 
 <br/>
