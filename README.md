@@ -23,7 +23,7 @@
 
 ### 🚀 About Me
 
-I work in System and Network Support at Akhuwat Institute in Kasur, looking after a campus network: Active Directory, Endpoint Central, Cisco VLANs and wireless, PoE cameras, cabling, and day to day troubleshooting. BS IT, University of the Punjab (2026). I am open to roles in Lahore and working toward System and Network Administration, then Cloud and DevOps.
+I work in System and Network Support at Akhuwat Institute, looking after a campus network: Active Directory, Endpoint Central, Cisco VLANs and wireless, PoE cameras, cabling, and day to day troubleshooting. BS IT, University of the Punjab (2026). I am open to roles in Lahore and working toward System and Network Administration, then Cloud and DevOps.
 
 Full details are on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) and my [Portfolio](https://shahbazzubair.github.io). My lab projects are pinned below.
 
@@ -34,7 +34,11 @@ Full details are on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) an
 **🖥️ Systems, OS & Endpoint Management**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,bash" height="48" title="Windows Server & OS, Ubuntu / Linux, PowerShell, Bash / WSL" />
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu,powershell,bash" height="52" title="Windows Server & OS, Ubuntu / Linux, PowerShell, Bash / WSL" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge" height="30" title="Active Directory" />
+  <img src="https://img.shields.io/badge/ManageEngine%20Endpoint%20Central-C52B33?style=for-the-badge" height="30" title="ManageEngine Endpoint Central" />
 </p>
 
 **💻 Virtualization & Homelab**
@@ -47,17 +51,19 @@ Full details are on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) an
 **🌐 Networking & Security**
 
 <p>
-  <img src="https://cdn.simpleicons.org/cisco/049FD9" height="48" title="Cisco Switches & Networking" />
+  <img src="https://cdn.simpleicons.org/cisco/049FD9" height="52" title="Cisco Switches & Networking" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/wireshark/167EC6" height="48" title="Wireshark" />
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=linux" height="48" title="PuTTY / SSH / Terminal" />
+  <img src="https://cdn.simpleicons.org/wireshark/167EC6" height="52" title="Wireshark" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-049FD9?style=for-the-badge" height="30" title="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/PuTTY-4D4D4D?style=for-the-badge" height="30" title="PuTTY / SSH" />
 </p>
 
 **⚙️ Developer Tools & Scripting**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" height="48" title="Python, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,mongodb" height="52" title="Python, Git, GitHub, VS Code, MySQL, MongoDB" />
 </p>
 
 ---
@@ -66,9 +72,9 @@ Full details are on my [LinkedIn](https://www.linkedin.com/in/shahbazzubair/) an
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shahbazzubair&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" height="165" />
+<img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=shahbazzubair&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" height="165" />
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahbazzubair&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="165" />
+<img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=shahbazzubair&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="165" />
 
 <br/><br/>
 
